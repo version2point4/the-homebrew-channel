@@ -1,5 +1,7 @@
 ![The Homebrew Channel](https://github.com/version2point4/the-homebrew-channel/blob/main/00000000/meta/icon.bin/arc/timg/icon_title.png) **디컴파일(역컴파일)**
 
+[![English](https://img.shields.io/badge/English-red?logo=github)](README.md)
+
 닌텐도 Wii용 '홈브루 채널(Homebrew Channel)'을 디컴파일한 결과물입니다.
 
 
