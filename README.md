@@ -1,4 +1,4 @@
-# The Homebrew Channel
+![The Homebrew Channel](images/screenshot.png)
 
 A decompilation of the Nintendo Wii Homebrew Channel.
 
